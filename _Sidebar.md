@@ -8,7 +8,7 @@
 - SOON:tm: Custom Recipes
 ### kotlinx.serialization
 - TODO: Config API
-- TODO: Bukkit Serializers
+- [[Bukkit Serializers]]
 ### Design Patterns
 - [[Singleton Services Pattern]]
 ### Other
