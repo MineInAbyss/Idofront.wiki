@@ -1,8 +1,8 @@
 - [[Home]]
-#### General stuff
+### General stuff
 - [[onEnable Helpers]]
 - [[Destructuring Events, Location, and more]]
-#### Design Patterns
+### Design Patterns
 - [[Singleton Services Pattern]]
-#### Other
+### Other
 - [[Other useful Kotlin libraries]]
